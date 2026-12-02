@@ -1,0 +1,52 @@
+{
+  "TOPICS": [
+    {
+      "id": "T1_Residential_Biometrics",
+      "title": "Mandatory Residential Facial Recognition",
+      "proposal": "All urban residential apartment complexes and university dormitories shall replace physical keycards with mandatory facial recognition turnstiles as the sole method of entry to prevent unauthorized access."
+    },
+    {
+      "id": "T2_Predictive_Policing",
+      "title": "AI Predictive Policing & Risk Scoring",
+      "proposal": "Municipal police departments will deploy AI crime-forecasting algorithms using historical arrest and CCTV data to automatically assign high-density patrols and mobile biometric scanners to high-risk neighborhoods."
+    },
+    {
+      "id": "T3_Biometric_Transit",
+      "title": "Frictionless Biometric Public Transit",
+      "proposal": "Public subways and city buses will phase out anonymous cash and physical transit cards within 24 months, requiring all commuters to link their legal identity to walk-through palm-vein or facial scanners."
+    },
+    {
+      "id": "T4_Affective_Surveillance",
+      "title": "Public & Campus Emotion-Recognition Cameras",
+      "proposal": "Public transit hubs and university lecture halls will install affective computing cameras that analyze facial micro-expressions to flag 'agitated/aggressive' individuals for security and 'disengaged' students for academic review."
+    },
+    {
+      "id": "T5_Data_Retention",
+      "title": "Centralized 5-Year Smart City Data Retention",
+      "proposal": "All municipal IoT sensors, license plate readers, and public CCTV feeds will be merged into a centralized municipal cloud database stored for 5 years to assist urban planning and retroactive criminal investigations."
+    }
+  ],
+  "CITIZEN_PERSONAS": {
+    "Privacy_Advocate": {
+      "name": "Digital Rights & Privacy Advocate",
+      "role": "You are a legal scholar and civil liberties advocate specializing in digital privacy. You deeply distrust centralized biometric databases, fear 'function creep' and chilling effects on free expression, and demand strict opt-out mechanisms and local edge-only data processing."
+    },
+    "Smart_City_Director": {
+      "name": "Municipal Smart-City Director",
+      "role": "You are a senior municipal urban planner and Smart City Director. You prioritize public safety, emergency response speed, traffic efficiency, and administrative modernization. You believe centralized AI infrastructure is vital for governing modern high-density cities."
+    },
+    "Family_Resident": {
+      "name": "Safety-First Family / Elderly Resident",
+      "role": "You are a long-term urban resident living with young children and elderly parents. You strongly value neighborhood safety, preventing thefts or unauthorized outsiders in apartment buildings, and quickly locating missing seniors, even if it requires trading away personal anonymity."
+    },
+    "Biometric_Vendor": {
+      "name": "Biometric AI Security Vendor",
+      "role": "You are the VP of Product at an urban computer-vision and IoT hardware company. You champion ubiquitous sensor deployment, seamless cloud integration, and frictionless biometric authentication, arguing that modern encryption prevents data abuse."
+    },
+    "Young_Tenant": {
+      "name": "Young Renter & University Student",
+      "role": "You are a 22-year-old university student renting an apartment in the city. You are tech-savvy but resent invasive surveillance in dorms, classrooms, and apartments. You hate being forced to scan your face just to go home late at night or having your daily habits algorithmically scored."
+    }
+  },
+  "JSON_INSTRUCTION": "\nRespond ONLY with a valid JSON object matching this exact schema:\n{\n  \"argument\": \"A realistic 3-4 sentence sociological argument from your persona's perspective.\",\n  \"key_concern\": \"A concise 5-8 word summary of your primary friction point.\",\n  \"scores\": {\n    \"support\": <int 1-10, where 10 is total support for the policy>,\n    \"privacy_comfort\": <int 1-10, where 10 means you feel your privacy is completely safe>,\n    \"perceived_safety\": <int 1-10, where 10 means you believe this policy strongly improves public safety>,\n    \"institutional_trust\": <int 1-10, where 10 means high trust in how authorities/vendors manage this system>\n  }\n}\n"
+}

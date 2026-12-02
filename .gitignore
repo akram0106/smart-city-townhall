@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.env*
+*.class
+*.vvp
+build/
+index/
+saved_models/
+*.pth
+*.pkl
+data/
+.ipynb_checkpoints/
+demo-output/
+figures/
+
+/demo-output/
